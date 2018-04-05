@@ -17,6 +17,5 @@ Given array S = [4,4,4,4], return 4. They are:
 如果l + r > targe则l之后(l+1,l+2...直到r-1)与r之和都会大于target，一共有(r-l)组。
 如果l + r < target则(r-1,r-2,...)与l之和都小于target那么直接l += 1。
 
-![Lintcode382](https://github.com/Isabella1118/Isabella1118.github.io/blob/gh-pages/382.png)
-
+!https://github.com/Isabella1118/Isabella1118.github.io/blob/gh-pages/382.png(Lintcode382)!
 
