@@ -12,6 +12,7 @@ Given array S = [4,4,4,4], return 4. They are:
 [4(2),4(3),4(4)]
 
 分析：
+
 三角形两边之和大于第三边：a <= b <= c and a + b > c，最小的两个数之和大于最大的数。
 
 和Two Pointers同一个套路。
