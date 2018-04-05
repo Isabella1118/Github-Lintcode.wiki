@@ -13,9 +13,13 @@ Given array S = [4,4,4,4], return 4. They are:
 
 分析：
 三角形两边之和大于第三边：a <= b <= c and a + b > c，最小的两个数之和大于最大的数。
+
 和Two Pointers同一个套路。
+
 如果暴力枚举Brute Force，则时间复杂度为O(n^3)。用Two Pointers能降到O(n^2)，批量操作。负循环c，看有多少a + b > c。
+
 如果L + R > targe则l之后(L+1,L+2...直到R-1)与R之和都会大于target，一共有(R-L)组。
+
 如果L + R < target则(R-1,R-2,...)与L之和都小于target那么直接L += 1。
 
 ![Lintcode382](https://github.com/Isabella1118/Isabella1118.github.io/blob/gh-pages/382.png)
