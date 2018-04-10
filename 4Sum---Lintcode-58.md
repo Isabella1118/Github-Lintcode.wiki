@@ -7,10 +7,12 @@ Example
 Given array S = {1 0 -1 0 -2 2}, and target = 0. A solution set is:
 
 (-1, 0, 0, 1)
+
 (-2, -1, 1, 2)
+
 (-2, 0, 0, 2)
 
-**枚举，负循环其中的两个数（i，j），然后用Two Pointers（left，right），left和right的元素之和等于target与i，j之和的差。**
+**枚举，负循环其中的两个数（i，j），然后用Two Pointers（left，right），left和right的元素之和等于target与i，j元素之和的差。**
 
 ![58](https://github.com/Isabella1118/Isabella1118.github.io/blob/gh-pages/58.png)
 
